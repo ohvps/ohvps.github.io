@@ -7,60 +7,30 @@
 
 <br/>
 
-**SÜRÜM 2.0.1 geçiş tarihleri şu şekildedir.**
+**SÜRÜM 2.1.0 geçiş tarihleri şu şekildedir.**
 
-- Sürüm Geçiş Tarihi : 7 Ekim 2026
+- Sürüm Yayınlanma Tarihi:  16 Kasım 2026
+- Sürüm Geçiş Tarihi : 31 Mart 2027
 
-**SÜRÜM 2.0.0 geçiş tarihleri şu şekildedir.**
+<br/>
+
+**SÜRÜM 2.1.0 sertifikasyon ve üretime geçiş tarihleri şu şekildedir.**
+
+- HHS Sertifikasyon Başlangıç ve Bitiş Tarihi : 3 Mayıs 2027 - 16 Ağustos 2027
+
+- YÖS Sertifikasyon Başlangıç ve Bitiş Tarihi : 3 Mayıs 2027 - 16 Ağustos 2027
+
+- HHS Üretime Geçiş Son Tarih: 3 Kasım 2027
+
+- YÖS Üretime Geçiş Son Tarih: 30 Kasım 2027
+
+- Eski Sürümün(2.0.1) Kaldırılma Tarihi : 24 Nisan 2028
+
+<br/>
   
-- Sürüm Geçiş Tarihi : 1 Ağustos 2025
 
-- HHS(1.1.0’dan 2.0.0'a geçecek olan ve direkt 2.0.0’a gelecek olan) Sertifikasyon Başlangıç Tarihi :  1 Eylül 2025
+[Sürüm Yönetimi](surum-yonetimi) bölümünden tarih bilgilerinin açıklamalarına ulaşılabilir. 
 
-- HHS(1.1.0’dan 2.0.0’a geçecek olan, direkt 2.0.0’a gelecek olan) Yeni Sürüm Üretime Geçiş Başlangıç Tarihi : 1 Ekim 2025
-
-- YÖS(1.1.0’dan 2.0.0'a geçecek olan ve direkt 2.0.0’a gelecek olan) Sertifikasyon Başlangıç Tarihi : 1 Ekim 2025
-
-- HHS(1.1.0’dan 2.0.0’a geçecek olan) Sertifikasyon Bitiş Tarihi : 16 Ocak 2026
-
-- HHS(1.1.0’dan 2.0.0’a geçecek olan) Yeni Sürüm Üretime Geçiş Son Tarihi: 1 Mart 2026
-
-- YÖS(1.1.0’dan 2.0.0'a geçecek olan ve direkt 2.0.0’a gelecek olan) Yeni Sürüm Üretime Geçiş Başlangıç Tarihi : 1 Mart 2026
-
-- YÖS(1.1.0’dan 2.0.0’a geçecek olan) Sertifikasyon Bitiş Tarihi : 15 Mayıs 2026
-
-- YÖS(1.1.0’dan 2.0.0'a geçecek olan ve direkt 2.0.0’a gelecek olan) Yeni Sürüm Üretime Geçiş Son Tarihi : 1 Haziran 2026'dan 1 Temmuz 2026’ya ertelenmiştir. (14.05.2026 tarihinde ilgili tarih güncellemesi sağlanmıştır.)
-
-- Eski Sürümün(1.1.0) Kaldırılma Tarihi : 1 Haziran 2026’dan 1 Temmuz 2026’ya ertelenmiştir. (14.05.2026 tarihinde ilgili tarih güncellemesi sağlanmıştır.)
-<br>
-
-**ÖNEMLİ BİLGİLENDİRME**: 31 Aralık 2025 tarihinde geçiş zorunluluğu olan HHS’lerin 1 Ağustos 2025 tarihinden sonra Sürüm 2.0.0 sertifikasyonuna gelmesi durumunda en geç 31 Aralık 2025 tarihine kadar sertifikasyon sürecini tamamlayarak üretime geçmeleri gerekmektedir.  
-
-YÖS’lerin sadece kendilerinin destekledikleri API sürümünü destekleyen HHS’leri listelemesi gerekmektedir.
-
-2.0.0 sürümü için hesap bilgisi rızası ve ödeme emri rızası oluşturmak isteyen YÖS kurumu için YOS API içerisinde apiBilgileri olarak "ODS" tanımı HHS tarafından kontrol edilmelidir. YÖS'ün ilgili tanımı olmaması halinde rıza isteğinde "TR.OHVPS.Resource.APIVersionNotSupported" hatası verilmelidir.
-
-[Sürüm Yönetimi](surum-yonetimi) bölümünden tarih bilgilerinin açıklamalarına ulaşılabilir.
-
-
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
 <br/>
 <br/>
 <br/>
